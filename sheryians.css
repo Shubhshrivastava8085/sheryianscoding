@@ -1,0 +1,1790 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}html,body{
+    height: 100%;
+    width:100%;
+}
+body{
+    background-color: #181D25;
+}
+img:hover{
+    scale:0.95;
+}
+button:hover{
+    scale:0.90;
+    color:aqua;
+}
+.alpha-redesign.privacy-v2 #ensModalWrapper .chevron::before,
+.alpha-redesign.privacy-v2 #ensModalWrapper .ensModal .ensTagsContent {
+	display: none !important;
+}
+
+@media (min-width: 768px) {
+.alpha-redesign #ensModalWrapper .ensToggleRowWrapper {
+    margin-right: 8px !important;
+}
+}
+
+
+.alpha-redesign.privacy-v2 #ensModalWrapper {
+    background: #2C343F !important;
+    
+    clip-path: inset(0 round 16px);
+    border: 1px solid #37404E !important;
+}
+
+.alpha-redesign .privacy-v2 #ensModalWrapper .ensModal {
+    padding: 0 40px 0 !important;
+    color: #fcfcfd !important;
+}
+
+
+.dontShow,
+.alpha-redesign .dontShow {
+    display: none;
+}
+
+/*Title*/
+.alpha-redesign.privacy-v2 #ensModalWrapper .ensModal .ensTitle {
+    position: sticky !important;
+    background: #2C343F !important;
+    z-index: 10003;
+    color: #fcfcfd !important;
+    margin-right: auto !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+html.alpha-redesign #ensModalWrapper .ensToggleRow {
+    border-color:white;
+}
+
+.alpha-redesign #ensModalWrapper .ensModal .ensTitleText {
+    font-size: 24px !important;
+    margin-right: auto !important;
+    padding-left: 8px !important;
+    padding-top: 20px;
+    color: #fcfcfd;
+}
+
+@media (min-width: 768px) {
+  .alpha-redesign #ensModalWrapper .card {
+    margin-right: 4px !important;
+  }
+}
+
+/*Buttons Gen Settings*/
+
+.alpha-redesign.privacy-v2 #ensModalWrapper .ensButtons{
+    display: flex !important;
+    flex-direction: column !important;
+}
+.alpha-redesign #ensModalWrapper .ensButtons{
+    padding: 16px 0 16px 0 !important;
+    background: #2C343F !important;
+}
+.alpha-redesign #ensModalWrapper .ensButtons .button {
+  display: inline-block;
+  color: #fcfcfd !important;                     
+  padding: 12px 24px !important;                 
+  border-radius: 999px !important;                 
+  cursor: pointer !important;  
+  border: none !important;
+}
+
+
+.alpha-redesign.privacy-v2 #ensCancel, .privacy-v2 #ensAcceptAll{
+    order: 0 !important;
+}
+.alpha-redesign.privacy-v2 #ensRejectAll{
+    order: 1 !important;
+}
+.alpha-redesign.privacy-v2 #ensSave{
+    order: 2 !important;
+}
+
+/*Buttons*/
+
+.alpha-redesign.privacy-v2 #ensModalWrapper .ensButtons #ensAcceptAll {
+    position: sticky !important;
+    bottom: 0;
+    background: #657081 !important;
+    z-index: 10003;
+    padding: 5px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+
+.alpha-redesign.privacy-v2 #ensModalWrapper .ensButtons #ensAcceptAll {
+    white-space: initial;
+    text-wrap-mode: initial;
+    white-space-collapse: initial;
+    border-radius: 999px !important;
+    border: 1px solid rgba(101, 112, 129, 0) !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons #ensAcceptAll:hover {
+  background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons #ensAcceptAll:disabled {
+  background-color: rgba(77, 87, 102, 0.5) !important;
+  color: rgba(252, 252, 253, 0.1) !important;
+  border: 1px solid rgba(252, 252, 253, 0.1) !important;
+  cursor: not-allowed;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons .button {
+  background-color: #181D25 !important;
+  cursor: pointer;
+  border: 1px solid #2C343F !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons #ensAcceptAll {
+    background-color: #657081 !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons .button:hover {
+  background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons .button:disabled {
+  background-color: rgba(77, 87, 102, 0.5) !important;
+  color: rgba(252, 252, 253, 0.1) !important;
+  border: 1px solid rgba(252, 252, 253, 0.1) !important;
+  cursor: not-allowed; 
+}
+
+.alpha-redesign #ensModalWrapper .ensButtons .button:focus-visible {
+    outline: 4px solid #0989FF !important;
+    outline-offset: 0px !important;
+}
+
+/*Hide Audi logo*/
+.alpha-redesign #ensModalWrapper .ensModal .icon {
+    display: none;
+}
+
+.alpha-redesign #ensModalWrapper a {
+    color: #fcfcfd !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensModal p {
+    color: rgba(252, 252, 253, 0.7) !important;
+}
+
+.alpha-redesign #ensModalWrapper .ensToggleLabel > :not(.card) {
+  color: #fcfcfd !important;
+  cursor: pointer;
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 30px;
+  padding-top: 2px;
+}
+
+.alpha-redesign #ensModalWrapper .nm-layerLink {
+    color: #fcfcfd;
+}
+
+/* Get the banner in front of the Acquire Chat */
+.alpha-redesign .acquire-livechat-widget {
+    z-index: 9999 !important;
+}
+
+/* BFSG-Test */
+.alpha-redesign .ensModal .card {
+    width: auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    cursor: pointer !important;
+    position: relative !important;
+    min-width: 50px !important;
+}
+
+.alpha-redesign .ensModal .switch {
+    all: unset !important;
+}
+
+.alpha-redesign .ensModal .ensCheckbox {
+    position: absolute !important;
+    opacity: 0 !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    clip: rect(0 0 0 0) !important;
+    white-space: nowrap !important;
+    clip-path: inset(100%) !important;
+    border: 1px solid rgba(219, 223, 230, 0.6) !important
+}
+
+/*Toggle*/
+
+.alpha-redesign .ensModal .toggle {
+    all: unset !important;
+    position: relative !important;
+    display: block !important;
+    border: 1px solid rgba(219, 223, 230, 0.6) !important;
+    width: 56px !important;
+    height: 32px !important;
+    background-color: rgba(24, 29, 37, 0.6) !important;
+    border-radius: 999px !important;
+    cursor: pointer !important;
+    transition: background-color 0.25s ease !important;
+}
+
+.alpha-redesign .ensModal .toggle::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 4px !important;
+    left: 4px !important;
+    width: 24px !important;
+    height: 24px !important;
+    background-color: #DBDFE6 !important;
+    border-radius: 50% !important;
+    transition: transform 0.25s ease !important;
+    transform: translateX(0px) !important;
+    z-index: 1 !important;
+}
+
+/*Hover Default Toggle*/
+.alpha-redesign .ensModal .toggle:hover {
+    background-color: rgba(44, 52, 63, 0.6) !important;
+}
+
+.alpha-redesign .ensModal .toggle:hover::before {
+    background-color: #C9D0D9 !important;
+}
+
+.alpha-redesign .ensModal .toggle::after {
+    content: "" !important;
+    position: absolute !important;
+    top: 8px !important;
+    left: 34px !important;
+    width: 16px !important;
+    height: 16px !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-image: url("data:image/svg+xml,%0A%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg id='IconOff'%3E%3Cpath id='zero' fill-rule='evenodd' clip-rule='evenodd' d='M8 5C6.34315 5 5 6.34315 5 8C5 9.65685 6.34315 11 8 11C9.65685 11 11 9.65685 11 8C11 6.34315 9.65685 5 8 5ZM8 6C6.89543 6 6 6.89543 6 8C6 9.10457 6.89543 10 8 10C9.10457 10 10 9.10457 10 8C10 6.89543 9.10457 6 8 6Z' fill='rgba(252, 252, 253, 0.7)'/%3E%3C/g%3E%3C/svg%3E%0A") !important;
+    transition: left 0.25s ease, background-image 0.25s ease !important;
+    z-index: 0 !important;
+}
+
+/* Toggle Disabled*/
+.alpha-redesign .ensModal .toggle:disabled {
+  background-color: rgba(55, 64, 78, 0.2) !important;
+}
+
+.alpha-redesign .ensModal .toggle:disabled::before {
+    background-color: rgba(252, 252, 253, 0.1) !important
+}
+
+.alpha-redesign .ensModal .toggle:disabled::after {
+    background-color: rgba(252, 252, 253, 0.1) !important;
+    display:none !important;
+}
+
+/* Checked Toggle */
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle {
+    background-color: skyblue !important;
+}
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle::before {
+    transform: translateX(24px) !important;
+    background-color: #181D25 !important;
+}
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle::after {
+    left: 8px !important;
+    background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg id='IconOn'%3E%3Cpath id='one' opacity='0.9' d='M7 4H8V12H7V4Z' fill='rgb(24, 29, 37)'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle:hover::before {
+    background-color: #2C343F !important;
+}
+
+/* Disabled Checked Toggle */
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle:disabled {
+    background-color: rgba(137, 255, 137, 0.5) !important; 
+}
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle:disabled::before {
+    background-color: rgba(24, 29, 37, 0.7) !important;
+}
+
+.alpha-redesign .ensModal .ensCheckbox:checked ~ .toggle:disabled::after {
+    display: none !important;
+}
+
+
+.alpha-redesign .ensModal .ensToggleLabel[for="defaultSlide"] .card {
+  display: none !important;
+  color: #fcfcfd;
+}
+
+.alpha-redesign .ensModal .ensCheckbox:focus-visible ~ .toggle {
+    outline: 4px solid #0989FF !important;
+    outline-offset: 0px !important;
+}
+
+.alpha-redesign .ensModal details {
+    height: auto !important;
+    min-height: 24px !important;
+}
+
+.alpha-redesign .ensModal summary {
+    height: 24px;
+    color: #fcfcfd;
+    text-decoration: underline;
+}
+
+.alpha-redesign .ensModal > div,
+.alpha-redesign .ensModal .btn-expand-hide {
+    margin: 8px !important; 
+    color: #fcfcfd !important;
+}
+
+.alpha-redesign.privacy-v2 #ensModalWrapper .btn-expand-hide {
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    .alpha-redesign.privacy-v2 #ensModalWrapper .ensModal .ensTitle{
+        padding-top: 16px !important;
+        padding-bottom: 16px !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .alpha-redesign.privacy-v2 #ensModalWrapper .ensModal{
+        padding: 0 20px 0 !important;
+    }
+}
+
+@media (max-width: 767px) {
+html.alpha-redesign #ensModalWrapper .ensModal .ensTitle{
+    padding: 0px !important;
+}
+} 
+
+@media (max-width: 767px) {
+.alpha-redesign .ensModal > div, .ensModal .btn-expand-hide{
+    margin: 0px !important;
+}
+}
+
+@media (max-width: 767px) {
+.alpha-redesign #ensModalWrapper .ensModal .ensTitleText{
+    padding: 8px 0 8px 0 !important;
+}
+}
+
+@media (max-width: 767px) {
+    .alpha-redesign #ensModalWrapper .ensButtons {
+        margin-right: 20px !important;
+        margin-left: 20px !important;
+    }
+}
+
+@media (max-width: 767px) {
+  .alpha-redesign #ensModalWrapper .ensToggleLabel > :not(.card) {
+    width: 70% !important;          
+    display: inline-block !important;
+    white-space: normal !important; 
+  }
+}
+
+/* Kollabieren von Marketing Title und Toggle verhindern */
+
+@media (max-width: 768px) {
+  .alpha-redesign #ensModalWrapper label.ensToggleLabel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .alpha-redesign #ensModalWrapper label.ensToggleLabel > :not(.card) {
+    flex-basis: 70%;
+    flex-shrink: 1;
+    white-space: normal;
+  }
+
+  .alpha-redesign #ensModalWrapper label.ensToggleLabel .card {
+    flex-shrink: 0;
+  }
+}
+
+
+
+/* Button Hover */
+
+.alpha-redesign #ensModalWrapper .ensButtons #ensAcceptAll:hover,
+.alpha-redesign #ensModalWrapper .ensButtons #ensRejectAll:hover,
+.alpha-redesign #ensModalWrapper .ensButtons #ensSave:hover{
+  background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+
+/* Button Transition Border Color */
+html.alpha-redesign #ensModalWrapper .ensButtons .button {
+    transition: border-color 0s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out !important;
+}
+
+.alpha-redesign #ensModalWrapper #ensRejectAll {
+  background-color: #181d25 !important;
+  border: 1px solid #36404e !important;
+}
+
+@media (max-width: 767px) {
+  .alpha-redesign #ensModalWrapper .ensButtons {
+    background: linear-gradient(transparent 0, #fff 45px);
+    display: block;
+    clear: none;
+    float: none;
+    margin: 0;
+    padding: 15px 15px 15px 15px !important;
+    position: fixed;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+    z-index: 10003;
+    text-align: center;
+  }
+  body {
+    margin: 0;
+    background-color: hsla(216, 23%, 8%, 1)
+  }
+
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  @font-face {
+    font-family: 'AudiType';
+    src: url('https://assets.one.audi/assets/fonts/AudiTypeVF.woff2')
+      format('woff2-variations');
+    font-display: swap;
+    font-style: normal;
+    font-stretch: 100% 130%;
+  }
+
+  :root {
+    --max-content-width: 1920px;
+    --page-margin: 16px;
+
+    @media (min-width: 375px) {
+      --page-margin: 28px;
+    }
+
+    @media (min-width: 768px) {
+      --page-margin: 40px;
+    }
+
+    @media (min-width: 1024px) {
+      --page-margin: 60px;
+    }
+
+    @media (min-width: 1440px) {
+      --page-margin: 96px;
+    }
+
+    @media (min-width: 1920px) {
+      --page-margin: 96px;
+    }
+
+    @property --gradient-start {
+      syntax: '<color>';
+      initial-value: transparent;
+      inherits: false;
+    }
+
+    @property --gradient-end {
+      syntax: '<color>';
+      initial-value: transparent;
+      inherits: false;
+    }
+
+    --spacing-relative-2xs: 4px;
+--spacing-relative-xs: 8px;
+--spacing-relative-sm: 12px;
+--spacing-relative-md: 16px;
+--spacing-relative-lg: 24px;
+--spacing-relative-xl: 28px;
+--spacing-relative-2xl: 36px;
+--spacing-relative-3xl: 40px;
+--spacing-relative-4xl: 48px;
+--spacing-relative-5xl: 64px;
+--spacing-relative-6xl: 80px;
+--spacing-relative-7xl: 96px;
+--spacing-relative-8xl: 120px;
+
+@media (min-width: 768px) {
+--spacing-relative-3xl: 48px;
+--spacing-relative-4xl: 64px;
+--spacing-relative-5xl: 72px;
+--spacing-relative-6xl: 88px;
+--spacing-relative-7xl: 104px;
+--spacing-relative-8xl: 136px;
+}
+
+@media (min-width: 1024px) {
+--spacing-relative-2xl: 40px;
+--spacing-relative-3xl: 56px;
+--spacing-relative-4xl: 72px;
+--spacing-relative-5xl: 88px;
+--spacing-relative-6xl: 104px;
+--spacing-relative-7xl: 128px;
+--spacing-relative-8xl: 168px;
+}
+
+@media (min-width: 1440px) {
+--spacing-relative-xl: 32px;
+--spacing-relative-2xl: 56px;
+--spacing-relative-3xl: 72px;
+--spacing-relative-4xl: 88px;
+--spacing-relative-5xl: 104px;
+--spacing-relative-6xl: 120px;
+--spacing-relative-7xl: 160px;
+--spacing-relative-8xl: 216px;
+}
+
+@media (min-width: 1920px) {
+--spacing-relative-xl: 40px;
+--spacing-relative-2xl: 72px;
+--spacing-relative-3xl: 88px;
+--spacing-relative-4xl: 104px;
+--spacing-relative-5xl: 120px;
+--spacing-relative-6xl: 136px;
+--spacing-relative-7xl: 176px;
+--spacing-relative-8xl: 248px;
+}
+/*current*/
+@font-face {
+	font-family: AudiType-Normal;
+	font-stretch: 100%;
+	font-style: normal;
+	font-weight: 400;
+	src: url(https://assets.audi.com/audi-fonts/1/AudiTypeVF.woff2) format("woff2-variations"),
+		url(https://assets.audi.com/audi-fonts/1/AudiType-Normal.woff2) format("woff2"),
+		url(https://assets.audi.com/audi-fonts/1/AudiType-Normal.woff) format("woff"),
+		url(https://assets.audi.com/audi-fonts/1/AudiType-Normal.ttf) format("truetype")
+}
+
+/* Hide old banner */
+html body .gbp-cookieinfo.js-cookieinfolayer {
+	display: none !important;
+}
+
+/* MODAL BACKDROP */
+#ensModalWrapper[style*="block"] ~ .ensModalBackdrop {
+    display: block;
+}
+div.ensModalBackdrop {
+    background-color: #000;
+    background-color: rgba(0, 0, 0, .4);
+    display: none;
+	height: 100%;
+    position: fixed; top: 0; left: 0; z-index: 10001;
+	width: 100%;
+}
+html .nm-ensBanner-isVisible--showLegalLayers div.ensModalBackdrop {
+	z-index: 99;
+}
+
+/* MODAL BASE */
+html #ensModalWrapper,
+html #ensModalWrapper .ensModal,
+html #ensModalWrapper .ensModal .ensTitle,
+html #ensModalWrapper .ensToggleLabel,
+html #ensModalWrapper .description,
+html #ensModalWrapper .button .ensCenter {
+    font-family: AudiType-Normal,sans-serif !important;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+html #ensModalWrapper {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+}
+html #ensModalWrapper * {
+	-webkit-box-sizing: inherit;
+    box-sizing: inherit;
+}
+#ensModalWrapper :active,
+#ensModalWrapper :focus {
+	outline: 0 !important;
+}
+
+/* MODAL STYLES */
+html #ensModalWrapper {
+	background-color: #fff;
+	box-shadow: 0 16px 28px 0 rgba(0,0,0,0.22),0 25px 55px 0 rgba(0,0,0,0.21);
+	border-radius: 4px;
+	height: auto; max-height: 85%;
+	margin-left: -325px;
+	margin-bottom: 50px;
+	overflow: auto;
+	overflow-x: hidden;
+	position: fixed; top: 50px !important; left: 50% !important; z-index: 10002;
+	width: 650px; min-width: 650px; max-width: 80%;
+}
+html.privacy-dnt-temp #ensModalWrapper,
+html.privacy-dnt-temp .ensModalBackdrop,
+.privacy-hide-banner #ensNotifyBanner[style*="block"],
+.privacy-hide-banner #ensNotifyBanner[style*="block"] + .ensModalBackdrop {
+	display: none !important;
+}
+html.privacy-increased-width #ensModalWrapper {
+	height: auto !important;
+	margin-left: -600px;
+	width: 1200px; max-width: 100%;
+}
+html .nm-ensBanner-isVisible--showLegalLayers #ensModalWrapper {
+	z-index: 100;
+}
+html #ensModalWrapper .ensModal {
+	font-size: 18px;
+	color: #333;
+	overflow: hidden;
+	overflow-y: auto;
+	padding: 20px 40px 0;
+	position: relative;
+	width: 100%;
+}
+html #ensNotifyBanner .btn-close,
+html #ensModalWrapper .ensModal .btn-close {
+	.webkit-appearance:none;
+	background: none;
+	border: 0;
+	box-shadow: none;
+	cursor: pointer;
+	height: 48px;
+	position: absolute; top: 0; right: 0; z-index: 1;
+	width: 48px;
+}
+html #ensNotifyBanner .btn-close:hover,
+html #ensModalWrapper .ensModal .btn-close:hover {
+	color: #4c4c4c;
+}
+html #ensModalWrapper .ensModal .ensTitle {
+	align-items: center;
+	color: #1f1f1f;
+	display: flex;
+	font-size: 18px;
+	font-weight: 500;
+	justify-content: center;
+	padding: 0 0 10px 0;
+	position: relative; top: 0; left: 0;
+	text-align: center;
+    width: 100%;
+}
+html #ensModalWrapper.ens-reject-enabled .ensModal .ensTitle {
+	text-align: left;
+}
+html #ensModalWrapper .consentDescription .ens-reject-all {
+	color: inherit;
+	position: absolute; top: 49px; right: 40px;
+	text-decoration: none;
+}
+html #ensModalWrapper .ensModal .icon {
+	margin-right: 20px;
+	position: relative; 
+	top: -3px;
+}
+html #ensModalWrapper .ensModal .ensTitleText {
+    font-size: 18px;
+	text-align: left;
+}
+html #ensModalWrapper .consentDescription {
+	color: #1f1f1f;
+	font-size: 14px;
+	line-height: 1.7;
+	margin: 0 0 20px;
+}
+html #ensModalWrapper hr {
+	display: none;
+}
+html #ensModalWrapper a {
+  text-decoration: underline;
+}
+#ensModalWrapper .ensToggleRowWrapper {
+	max-height: 100%;
+	overflow: auto;
+}
+html #ensModalWrapper .ensToggleRow {
+	border-color: #ddd;
+	border-style: solid;
+	border-width: 1px 0 0 0;
+	margin-bottom: 20px;
+	opacity: 1 !important;
+	padding-top: 15px;
+	text-align: left;
+}
+html #ensModalWrapper .ensToggleRow.hide {
+	display: none !important;
+}
+html #ensModalWrapper .ensToggleLabel {
+	cursor: pointer;
+    display: block;
+	font-size: 16px;
+    font-weight: 500;
+    line-height: 30px;
+	padding-top: 2px;
+}
+html #ensModalWrapper #toggleRow-required .ensToggleLabel {
+	cursor: default;
+}
+html #ensModalWrapper .ensToggleLabel[for="defaultSlide"] .card {
+	display: none;
+}
+#ensModalWrapper .card {
+	float: right;
+	height: 20px;
+	margin: 5px;
+	overflow: visible;
+	outline: none !important;
+	position: relative;
+	text-align: center;
+	width: 50px;
+}
+/* 
+Causes the Toggle to not be selectable via keyboard
+#ensModalWrapper .ensCheckbox {
+	display: none;
+} */
+
+/*This will do the same but allow the toggle to be focusable*/
+#ensModalWrapper .ensCheckbox{
+    position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	clip: rect(0 0 0 0);
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+/* Make focus visible for keyboard controls */
+#ensNotifyBanner a:focus-visible,
+#ensModalWrapper a:focus-visible,
+#ensNotifyBanner button:focus-visible,
+#ensModalWrapper button:focus-visible,
+#ensNotifyBanner summary:focus-visible,
+#ensModalWrapper summary:focus-visible,
+#ensNotifyBanner .ensToggleRow .card:focus-visible,
+#ensModalWrapper .ensToggleRow .card:focus-visible,
+#ensModalWrapper #ensModalLink {
+    outline: 2px solid #007aff !important;
+    outline-offset: 2px !important;
+}
+
+/*Focus on the toggle*/
+.ensCheckbox:focus + .switch,
+.ensCheckbox:focus + .switch + .toggle,
+.ensCheckbox:focus ~ .toggle,
+.ensCheckbox:focus ~ .switch {
+  outline: 2px solid #007aff;
+  outline-offset: 2px;
+}
+
+html #ensModalWrapper .ensModal .switch {
+	background-color: #bbb;
+	border-radius: 10px;
+	display: block;
+	height: 15px;
+	margin-left: -1px;
+	position: absolute; top: 0;
+	width: 50px;
+}
+html #ensModalWrapper .ensModal input[type='checkbox']:checked ~ .switch {
+	background: #000 !important;
+	transition: .5s;
+}
+#ensModalWrapper .ensToggleRow .toggle {
+	background-color: #fff;
+	border-radius: 50%;
+	box-shadow: 1px 1px 7px #808080;
+	display: block;
+	height: 25px;
+	position: absolute; top: -5px; left: -2px;
+	transition: .5s;
+	width: 25px;
+}
+html #ensModalWrapper .ensModal input[type='checkbox']:checked ~ .toggle {
+	left: 25px;
+}
+html #ensModalWrapper .description {
+	clear: both;
+	color: #1f1f1f;
+	font-size: 13px;
+	line-height: 1.7;
+	margin-top: 0;
+	padding-right: 70px;
+	max-width: 600px;
+}
+html.privacy-increased-width #ensModalWrapper .consentDescription,
+html.privacy-increased-width #ensModalWrapper .ensToggleLabel,
+html.privacy-increased-width #ensModalWrapper .description {
+	font-size: 12px;
+}
+html.privacy-increased-width #ensModalWrapper .consentDescription,
+html.privacy-increased-width #ensModalWrapper .description {
+	max-width: 100%;
+}
+html.privacy-increased-width #ensModalWrapper .ensToggleLabel {
+	/* font-weight: bold; */
+  	font-size: 14px;	
+}
+html #ensModalWrapper .ensCheckbox[disabled] ~ .switch,
+html #ensModalWrapper .ensCheckbox[disabled] ~ .toggle {
+	cursor: not-allowed
+}
+html #ensModalWrapper .ensToggleRow:first-child .description {
+	padding-right: 0 !important;
+}
+#ensModalWrapper .ensButtons {
+  	float: none;
+	margin-top: 15px;
+	padding: 0 20px 20px;
+}
+.privacy-increased-width #ensModalWrapper .ensButtons {
+	align-items: stretch;
+	display: flex;
+	flex-direction: row-reverse;
+	padding-left: 0;
+	padding-right: 0;
+}
+html #ensModalWrapper .ensButtons .button {
+	align-items: center;
+	background: none;
+	background-color: #fff;
+	border: 1px solid #000;
+	border-radius: 0;
+	box-shadow: none;
+	color: #000;
+	cursor: pointer;
+	display: inline-block;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	height: auto;
+	justify-content: center;
+	line-height: 26px;
+	margin: 10px 0px;
+	padding: 15px 30px;
+	position: relative;
+	text-align: center;
+	width: 100%;
+	-webkit-transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+	-o-transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+    transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+    white-space: nowrap;
+    min-width: 240px; 
+}
+html #ensModalWrapper.buttons-color-black .ensButtons .button {
+	background-color: #000;
+	color: #fff;
+}
+html.privacy-increased-width #ensModalWrapper .ensButtons .button {
+	margin-left: 1rem;
+	margin-right: 1rem;
+	white-space: normal;
+}
+html #ensModalWrapper .ensButtons .button[disabled] {
+	cursor: not-allowed;
+	opacity: .5 !important;
+}
+html #ensModalWrapper .ensButtons #ensCancel {
+	background-color: #000;
+	color: #fff;
+}
+html #ensModalWrapper .ensButtons .button:hover {
+	opacity: .7;
+}
+html section#ensModalWrapper.ens-three-btns .ensButtons .button,
+html section#ensModalWrapper.ens-three-btns .ensButtons #ensCancel.button {
+    min-width: 0;
+}
+#toggleRow-donottrack {
+	display: none !important;
+}
+.privacy-dnt #ensModalWrapper .card {
+	cursor: not-allowed;
+}
+#ens-accept-all-link {
+	display: block;
+	text-align: center;
+}
+
+/* MOBILE STYLES */
+@media (max-width: 1200px) {
+	html.privacy-increased-width #ensModalWrapper {
+		margin-left: auto;
+		margin-right: auto;
+		left: 0 !important;
+		right: 0;
+		max-width: 80%;
+	}
+}
+@media (max-width: 767px) {
+	
+	html #ensModalWrapper {
+		border-bottom-left-radius: 0;
+		border-bottom-right-radius: 0;
+		box-shadow: none;
+		max-height: 78%; height: auto !important;
+		margin-left: 0; margin-bottom: 0;
+		overflow-y: auto;
+		position: fixed; top: 22% !important; left: 0 !important; right: 0; bottom: 0 !important;
+		width: auto; min-width: 0; max-width: 100%;
+    }
+	html #ensModalWrapper.buttons-placement-bottom,
+	html.privacy-v3 #ensModalWrapper {
+		max-height: 100%;
+	}
+	html #ensModalWrapper.buttons-placement-bottom {
+		max-width: 100%;  
+	}
+	html #ensModalWrapper .ensModal {
+		/* max-height: 100% !important; - issue with audi.pl */
+		overflow: visible;
+		padding: 20px 20px 0;
+		position: relative;
+		width: 100%;
+	}
+	html #ensModalWrapper .ensToggleRowWrapper {
+		height: 100%;
+		overflow: visible;
+		padding-bottom: 170px;
+	}
+	html #ensModalWrapper.ens-three-btns .ensToggleRowWrapper {
+		padding-bottom: 250px;
+	}
+	html #ensModalWrapper.buttons-placement-bottom .ensToggleRowWrapper {
+		height: auto;
+		overflow: auto;
+		padding: 0;
+	}
+	html #ensModalWrapper.ens-reject-enabled .ensModal .ensTitle {
+		margin-top: 40px;
+	}
+	html #ensModalWrapper .consentDescription .ens-reject-all {
+		top: 40px;
+	}
+	#ensModalWrapper #ensCancel,
+	#ensModalWrapper #ensSave {
+		display: block;
+		flex: none;
+		margin-left: 0;
+        width: 100%;
+        white-space: initial;
+    }
+	#ensModalWrapper .ensButtons {
+		background: linear-gradient(transparent 0, #fff 45px);
+		display: block;
+		clear: none;
+		float: none;
+        margin: 0;
+        padding: 50px 10px 0;
+		position: fixed; bottom: 0; left: 0; right: 0; z-index: 10003;
+		text-align: center;
+    }
+	#ensModalWrapper.buttons-placement-bottom .ensButtons {
+		background: none;
+		position: static;
+		padding: 0 10px 10px;
+	}
+	.privacy-increased-width #ensModalWrapper .ensButtons {
+		display: block;
+		padding-left: 0;
+		padding-right: 0;
+	}
+	html #ensModalWrapper .ensButtons .button {
+		margin: 10px 0px;
+		min-width: 120px;
+	}
+}
+
+/*Mobile buttons color fix*/
+#ensNotifyBanner button,
+#ensModalWrapper button {
+   color: inherit;
+}
+.privacy-v2 #ensModalWrapper .chevron::before,
+.privacy-v2 #ensModalWrapper .ensModal .ensTagsContent {
+	display: none !important;
+}
+/* BANNER + MODAL */
+html.privacy-v1 #ensNotifyBanner svg,
+html.privacy-v1 #ensModalWrapper svg {
+	height: 100%;
+	margin: 0;
+}
+
+/* BANNER */
+#ensNotifyBanner {
+	background-color: #fff;
+	border: 0;
+    -webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	box-shadow: 0 16px 28px 0 rgba(0,0,0,0.22),0 25px 55px 0 rgba(0,0,0,0.21);
+	border-radius: 4px;
+	color: #1f1f1f;
+    font-family: AudiType-Normal,sans-serif !important;
+	height: auto; max-height: 90%;
+    opacity: 1;
+	overflow: auto;
+	position: fixed; top: 35%; bottom: auto; left: 10% !important; z-index: 10002;
+	width: 80%; min-width:650px; max-width: 80%;
+}
+.nm-ensBanner-isVisible--showLegalLayers #ensNotifyBanner {
+    z-index: 100;
+}
+#ensNotifyBanner * {
+	-webkit-box-sizing: inherit;
+	box-sizing: inherit;
+}
+#ensNotifyBanner :active,
+#ensNotifyBanner :focus {
+	outline: 0 !important;
+}
+#ensNotifyBanner[style*="block"] ~ .ensModalBackdrop.banner {
+	display: block;
+}
+#ensNotifyBanner a {
+    color: #1f1f1f;
+    font-size: inherit;
+	text-decoration: underline;
+}
+#ensNotifyBanner > div:nth-child(1) {
+	display: inline-block;
+	font-size: 16px;
+	line-height: 26px;
+	margin-bottom: 10px;
+}
+#ensNotifyBanner .ensButtons {
+	clear: none;
+	display: block;
+	float: none;
+	margin: 0 0 0 20px;
+}
+#ensNotifyBanner #ensCloseBanner,
+#ensNotifyBanner .ens-priv-btn-secondary,
+#ensNotifyBanner .ens-reject-all,
+#ensNotifyBanner #ensRejectAll,
+#ensNotifyBanner #ensAcceptAll,
+#ensNotifyBanner #ensOpenModal {
+	align-items: center;
+	background: none;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	color: #fff;
+	cursor: pointer;
+    display: block;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	height: auto;
+	justify-content: center;
+	line-height: 26px;
+	margin: 10px 0;
+	padding: 15px 30px;
+	text-align: center;
+	width: 100%;
+	-webkit-transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+	-o-transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+    transition: border-color .3s,background-color .3s ease-in-out,color .3s ease-in-out,opacity .3s ease-in-out;
+    white-space: nowrap;
+}
+#ensNotifyBanner #ensCloseBanner:hover,
+#ensNotifyBanner .ens-priv-btn-secondary:hover,
+#ensNotifyBanner .ens-reject-all:hover,
+#ensNotifyBanner #ensRejectAll:hover,
+#ensNotifyBanner #ensAcceptAll:hover,
+#ensNotifyBanner #ensOpenModal:hover {
+	opacity: .7;
+}
+#ensNotifyBanner .ensClear {
+	display: none;
+}
+#ensNotifyBanner .ensModalLink:hover {
+	opacity: .7;
+}
+#ensNotifyBanner #ensAcceptAll {
+	background-color: #000;
+	border: 1px solid #000;
+	color: #fff;
+  	order: 1;
+}
+#ensNotifyBanner .ens-priv-btn-secondary,
+#ensNotifyBanner .ens-reject-all,
+#ensNotifyBanner #ensRejectAll,
+#ensNotifyBanner #ensOpenModal {
+	background-color: #fff;
+	border: 1px solid #1f1f1f;
+	color: #1f1f1f;
+}
+.privacy-dnt #ensNotifyBanner[style*="block"] {
+	display: none !important;
+}
+
+/* MODAL */
+html.privacy-v1 #ensModalWrapper {
+	overflow: hidden;
+}
+html.privacy-v1 #ensModalWrapper .ensButtons .button,
+html.privacy-v1 #ensModalWrapper .ensButtons #ensCancel.button {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    display: flex;
+    flex: 1;
+    margin-left: 20px;
+    min-width: 240px; width: auto;
+}
+html.privacy-v1 #ensModalWrapper .ensButtons #ensSave.button {
+    background-color: #000;
+    color: #fff;
+}
+.privacy-v1 #ensModalWrapper .ensToggleRowWrapper {
+	overflow-y: auto;
+}
+.privacy-v1 #ensModalWrapper .ensButtons {
+	display: flex;
+}
+.privacy-v1 #ensModalWrapper .chevron::before,
+.privacy-v1 #ensModalWrapper .ensModal .ensTagsContent {
+	display: none !important;
+}
+
+/* WIDGET */
+#ensConsentWidget {
+    cursor: pointer;
+    right: auto; left: 5%; z-index: 999999;
+}
+
+
+
+@media (max-width: 1024px) {
+	/* BANNER */
+	#ensNotifyBanner {
+		border-radius: 0;
+		min-width: 100%;
+		bottom: 0; top: auto; left: 0 !important;
+	}
+}
+
+@media (min-width: 768px) {
+	/* BANNER */
+	#ensNotifyBanner {
+    	-webkit-box-align: center;
+		-webkit-align-items: center;
+		-ms-flex-align: center;
+		align-items: center;
+		-webkit-box-pack: center;
+		-webkit-justify-content: center;
+		-ms-flex-pack: center;
+		justify-content: center;
+		padding: 24px 30px;
+  	}
+	#ensNotifyBanner[style*="block"] {
+		display: -webkit-box !important;
+		display: -webkit-flex !important;
+		display: -ms-flexbox !important;
+		display: flex !important;
+	}
+	#ensNotifyBanner > div:nth-child(1) {
+		margin-bottom: 0;
+		margin-right: 0;
+	}
+}
+@media (max-width: 767px) {
+	/* BANNER */
+	#ensNotifyBanner .ensButtons {
+    	display: block;
+    	margin: 0;
+		text-align: center;
+		width: 100%;
+	}
+  
+  	#ensNotifyBanner #ensCloseBanner,
+	#ensNotifyBanner .ens-priv-btn-secondary,
+	#ensNotifyBanner .ens-reject-all,
+	#ensNotifyBanner #ensRejectAll,
+	#ensNotifyBanner #ensOpenModal {
+		display: block;
+		flex: none;
+		margin-left: 0;
+    	width: 100%;
+    	white-space: initial;
+	}
+  
+	/* MODAL */
+	.privacy-v1 #ensModalWrapper {
+	    overflow: hidden;
+	}
+  	html.privacy-v1 #ensModalWrapper .ensModal {
+		overflow: auto;  
+	}
+	.privacy-v1 #ensModalWrapper .ensButtons {
+	    background: linear-gradient(transparent 0, #fff 45px);
+        clear: none;
+        display: block;
+		float: none;
+        margin: 0;
+        padding: 50px 20px 20px;
+        text-align: center;
+        width: 100%;
+	}
+	html.privacy-v1 #ensModalWrapper .ensButtons .button {
+        display: block;
+        flex: none;
+		margin: 10px 10px 0 0;
+        min-width: 120px;
+        white-space: initial;
+        width: 100%;
+    }
+    html.privacy-v1 #ensModalWrapper .ensButtons .button,
+    html.privacy-v1 #ensModalWrapper .ensButtons #ensCancel.button {
+        margin-left: 0; margin-right: 0;
+        width: 100%;
+    }
+    html.privacy-v1 #ensModalWrapper .ensToggleRowWrapper {
+        margin-bottom: 0;
+    }
+}
+html.privacy-v3 #ensModalWrapper {
+	display: none;
+}
+.privacy-v3 .privacy-dnt #ensModalWrapper .ensToggleLabel {
+	cursor: not-allowed;
+	pointer-events: none;
+}
+.privacy-v3 #ensModalWrapper .btn-expand-hide,
+html.privacy-v3 #ensModalWrapper .ensToggleLabel {
+	display: inline-block; vertical-align: middle;
+}
+.privacy-v3 #ensModalWrapper .btn-expand-hide {
+	-webkit-appearance: none;
+	appearance: none;
+	background: none;
+	border: 0;
+	cursor: pointer;
+	margin: 10px 0 0;
+	padding: 0;
+	text-align: left;
+}
+.privacy-v3 #ensModalWrapper .ens-toggle-row-item ~ .ensTagsContent,
+.privacy-v3 #ensModalWrapper .ensToggleLabel.chevron.bottom::before {
+	display: none;
+}
+.privacy-v3 #ensModalWrapper .ensToggleRow.active .ensTagsContent {
+	display: block;
+}
+html.privacy-v3 #ensModalWrapper .ens-toggle-row-item .ensToggleLabel {
+	cursor: default;
+}
+.privacy-v3 #ensModalWrapper #toggleRow-required .ensToggleLabel.chevron::before,
+.privacy-v3 #ensModalWrapper #toggleRow-required .ensTagsContent,
+.privacy-v3 #ensModalWrapper label[for="defaultSlide"]:before,
+.privacy-v3 #ensModalWrapper label[for="defaultSlide"] ~ .ensTagsContent,
+.privacy-v3 #ensModalWrapper #toggleRow-required .btn-expand-hide {
+	display: none !important;
+}
+.privacy-v3 .icon-chevron {
+	display: inline-block; vertical-align: middle;
+  	height: 0;
+	margin-right: 5px;
+	position: relative; top: -1px;
+	width: 0;
+}
+.privacy-v3 .icon-chevron.chevron-right {
+	border-top: 6px solid transparent;
+	border-bottom: 6px solid transparent;
+	border-left: 8px solid #000;
+}
+.privacy-v3 .icon-chevron.chevron-down {
+	border-top: 8px solid #000;
+	border-right: 6px solid transparent;
+	border-left: 6px solid transparent;
+}
+.privacy-v3 #ensModalWrapper .card {
+	cursor: pointer;
+	margin-top: 7px;
+}
+.privacy-v3 .ensTagsContent {
+	border-top: 1px solid #ddd;
+	margin-top: 10px;
+}
+.privacy-v3 #ensModalWrapper .tagContainer,
+.privacy-v3 #ensModalWrapper .ensTagsContent .ensToggleLabel,
+.privacy-v3 #ensModalWrapper .ensTagsContent .description {
+	color: #666;
+}
+.privacy-v3 #ensModalWrapper .tagContainer {
+	margin: 10px 0 10px 25px;
+}
+.privacy-v3 #ensModalWrapper .ensTagsContent .ensToggleLabel {
+	cursor: default;
+	display: block;
+}
+.privacy-v3 #ensModalWrapper .ensTagsContent .card {
+	cursor: pointer;
+}
+.privacy-v3 #ensModalWrapper .ensButtons .button {
+	background-color: #000;
+	color: #fff;
+}
+.privacy-v3 .chevron:before {
+	display: none;
+}
+@media (max-width: 767px) {
+	.privacy-v3 #ensModalWrapper .ensToggleRowWrapper {
+		height: auto;
+		overflow: auto;
+		padding-bottom: 0;
+	}
+	.privacy-v3 #ensModalWrapper .ensButtons {
+		background: none;
+		margin-top: 15px;
+		padding: 0 20px 20px;
+		position: static;
+	}
+}
+
+@media (min-width: 769px) {
+    html.privacy-increased-width.privacy-v3 #ensModalWrapper, #ensModalWrapper {
+        height: fit-content !important;
+    }
+}
+html.alpha-redesign #ensModalWrapper .description,
+html.alpha-redesign #ensModalWrapper .consentDescription{
+    color: rgba(252, 252, 253, 0.7); }
+    
+
+.alpha-redesign.privacy-v1 #ensModalWrapper .ensModal .ensTitleText {
+    padding-left: 0px !important;
+}
+
+/*V1 Banner - Buttons*/
+
+.alpha-redesign.privacy-v1 #ensModalWrapper .ensButtons #ensSave.button {
+    width: auto !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons,
+.privacy-de-LU #ensModalWrapper .ensButtons,
+.privacy-sv #ensModalWrapper .ensButtons,
+.privacy-it-IT #ensModalWrapper .ensButtons {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 16px 0 16px 0 !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons .button,
+.privacy-de-LU #ensModalWrapper .ensButtons .button,
+.privacy-sv #ensModalWrapper .ensButtons .button,
+.privacy-it-IT #ensModalWrapper .ensButtons .button {
+  display: inline-block;
+  color: #fcfcfd !important;                     
+  padding: 12px 24px !important;                 
+  border-radius: 999px !important;                 
+  cursor: pointer !important;  
+  border: none !important;
+  background-color: #181d25 !important;
+  border: 1px solid #36404e !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensSave.button,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensSave.button,
+.privacy-sv #ensModalWrapper .ensButtons #ensSave.button,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensSave.button,
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensRejectAll.button,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensRejectAll.button,
+.privacy-sv #ensModalWrapper .ensButtons #ensRejectAll.button,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensRejectAll.button {
+    background-color: #181d25 !important;
+    border: 1px solid #36404e !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensAcceptAll,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensAcceptAll,
+.privacy-sv #ensModalWrapper .ensButtons #ensAcceptAll,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensAcceptAll {
+    position: sticky !important;
+    bottom: 0;
+    z-index: 10003;
+    padding: 5px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    white-space: initial;
+    text-wrap-mode: initial;
+    white-space-collapse: initial;
+    border-radius: 999px !important;
+    border: 1px solid rgba(101, 112, 129, 0) !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensAcceptAll:hover,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensAcceptAll:hover ,
+.privacy-sv #ensModalWrapper .ensButtons #ensAcceptAll:hover ,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensAcceptAll:hover,
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensRejectAll:hover,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensRejectAll:hover ,
+.privacy-sv #ensModalWrapper .ensButtons #ensRejectAll:hover ,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensRejectAll:hover{
+  background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons #ensAcceptAll:disabled,
+.privacy-de-LU #ensModalWrapper .ensButtons #ensAcceptAll:disabled,
+.privacy-sv #ensModalWrapper .ensButtons #ensAcceptAll:disabled,
+.privacy-it-IT #ensModalWrapper .ensButtons #ensAcceptAll:disabled {
+  background-color: rgba(77, 87, 102, 0.5) !important;
+  color: rgba(252, 252, 253, 0.1) !important;
+  border: 1px solid rgba(252, 252, 253, 0.1) !important;
+  cursor: not-allowed;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons .button:hover,
+.privacy-de-LU #ensModalWrapper .ensButtons .button:hover,
+.privacy-sv #ensModalWrapper .ensButtons .button:hover,
+.privacy-it-IT #ensModalWrapper .ensButtons .button:hover {
+  background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons .button:disabled,
+.privacy-de-LU #ensModalWrapper .ensButtons .button:disabled,
+.privacy-sv #ensModalWrapper .ensButtons .button:disabled,
+.privacy-it-IT #ensModalWrapper .ensButtons .button:disabled {
+  background-color: rgba(77, 87, 102, 0.5) !important;
+  color: rgba(252, 252, 253, 0.1) !important;
+  border: 1px solid rgba(252, 252, 253, 0.1) !important;
+  cursor: not-allowed; 
+}
+
+.privacy-fr-LU #ensModalWrapper .ensButtons .button:focus-visible,
+.privacy-de-LU #ensModalWrapper .ensButtons .button:focus-visible,
+.privacy-sv #ensModalWrapper .ensButtons .button:focus-visible,
+.privacy-it-IT #ensModalWrapper .ensButtons .button:focus-visible {
+        
+    outline: 4px solid #0989FF !important;
+    outline-offset: 0px !important;
+}
+
+
+/* IT Notify Banner Adjustments */
+
+.privacy-it-IT.alpha-redesign #ensNotifyBanner {
+    top: 20% !important;
+    overflow-y: auto !important; 
+    overflow-x: hidden !important;
+}
+
+@media (max-width: 1024px) {
+  /* Banner über die ganze Breite, max. Bildschirmhöhe und scrollbar */
+.privacy-it-IT  #ensNotifyBanner {
+    position: fixed !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    max-height: 100vh;
+    /*display: flex;*/
+    flex-direction: column;
+    overflow: auto; 
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+
+  
+@media (max-width: 1024px) {
+    .privacy-it-IT  #ensNotifyBanner #ensBannerDescription {
+    margin-top: 15px !important;      
+    margin-bottom: 0.75rem;
+  }
+}
+
+  /* Buttons immer am unteren Rand, mit Hintergrund und Schatten */
+.privacy-it-IT  #ensNotifyBanner .ensButtons {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    padding-bottom: 5px !important;
+    padding-top: 5px !important;
+    background: #2C343F !important;
+    flex-shrink: 0;
+    z-index: 2;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .privacy-it-IT #ensNotifyBanner #ensBannerDescription {
+    margin: 0 15px !important;
+    margin-top: 0px !important;
+    max-height: 600px !important;
+  }
+}
+
+/* SE Mobile Buttons Adjustment */
+
+@media (max-width: 767px) {
+.alpha-redesign.privacy-sv  #ensModalWrapper .ensButtons {
+    background: linear-gradient(transparent 0, #fff 45px);
+    display: block;
+    clear: none;
+    float: none;
+    margin: 0;
+    padding: 10px 45px 20px 5px !important;
+    position: fixed;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+    z-index: 10003;
+    text-align: center;
+  }
+}
+
+
+@media (min-width: 768px) {
+.privacy-sv  .alpha-redesign #ensModalWrapper .ensButtons {
+    margin-right: 35px !important;
+    margin-left: 0px;
+  }
+}
+
+/* SE Primary Button Adjustment */
+
+.privacy-sv #ensNotifyBanner .ensButtons #ensAcceptAll {
+   background-color: #181d25 !important;
+}
+
+.privacy-sv #ensModalWrapper .ensButtons #ensAcceptAll {
+  background-color: #181d25 !important;
+  border: 1px solid #36404e !important;
+}
+
+.privacy-sv #ensNotifyBanner .ensButtons #ensAcceptAll:hover {
+background-color: #2C343F !important;
+  cursor: pointer;
+  border: 1px solid rgba(219, 223, 230, 0.2) !important;
+}
+.ensCenter {
+    text-align: center;
+}
+
+#ensModalWrapper {
+    border: 1px solid #333;
+    position: fixed;
+    max-width: 80%;
+    border: 1px solid #000;
+    display: none;
+    box-shadow: 5px 5px 5px grey;
+    background-color: #fff;
+    padding: 20px 0;
+    z-index: 9999;
+}
+
+.ensModal {
+    font-family: Roboto, Arial, sans-serif;
+}
+
+.ensModal input[type="checkbox"] {
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap; /* added line */
+}
+
+.ensModal input[type="checkbox"]:checked ~ .toggle {
+    background: #fff;
+    left: 36px;
+    transition: 0.5s;
+}
+
+.ensModal input[type="checkbox"]:checked ~ .switch {
+    background: #43a047;
+    transition: 0.5s;
+}
+
+.ensModal .switch {
+    display: block;
+    width: 50px;
+    height: 15px;
+    background: #939393;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    transition: 0.5s;
+}
+
+.ensModal .toggle {
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    transition: 0.5s;
+}
+
+.ensModal .card {
+    display: inline-block;
+    margin: 9px;
+    margin: 5px;
+    width: 50px;
+    height: 20px;
+    text-align: center;
+    position: relative;
+    float: right;
+}
+
+.ensModal {
+    font-size: 18px;
+    color: #333;
+    padding: 20px;
+}
+
+.ensToggleRow {
+    margin-bottom: 10px;
+}
+
+.ensToggleLabel {
+    margin-right: 5px;
+}
+
+.ensButtons {
+    clear: both;
+    margin-top: 15px;
+    float: right;
+}
+
+.ensButtons .button {
+    display: inline-block;
+    position: relative;
+    width: 120px;
+    height: 32px;
+    border-radius: 2px;
+    font-size: 0.9em;
+    background-color: #fff;
+    color: #646464;
+    margin-left: 20px;
+}
+
+.ensButtons .button.grey {
+    background-color: #eee;
+}
+
+.ensButtons .button.blue {
+    background-color: #2b5cac;
+    color: #fff;
+}
+
+.ensButtons .button.raised {
+    transition: box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    transition-delay: 0.2s;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+}
+
+.ensButtons .button.raised:active {
+    box-shadow: 0 8px 17px 0 rgba(0, 0, 0, 0.2);
+    transition-delay: 0s;
+}
+
+.ensModal .ensTitle {
+    margin: 5px;
+    width: 95%;
+    color: #74736f;
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    padding-left: 5%;
+    padding-top: 13px;
+    padding-bottom: 3px;
+    text-align: center;
+}
+
+.ensModal .consentDescription {
+    color: #333;
+    font-size: 14px;
+}
+
+.ensModal hr {
+    color: #c5c5c5;
+}
+
+.ensModal .description {
+    max-width: 600px;
+    font-size: 12px;
+    margin-top: 15px;
+    clear: both;
+}
+
+.ensToggleLabel.chevron::before {
+    border-style: solid;
+    border-width: 2px 2px 0 0;
+    content: "";
+    display: inline-block;
+    height: 8px;
+    margin: 0 5px 2px 0;
+    position: relative;
+    width: 8px;
+}
+
+.ensToggleLabel.chevron.right:before {
+    transform: rotate(45deg);
+}
+
+.ensToggleLabel.chevron.bottom:before {
+    margin-left: 2px;
+    margin-bottom: 3px;
+    transform: rotate(135deg);
+}
+
+.ensModal .ensTagsContent {
+    display: none;
+    padding: 0 0 0 20px;
+}
+
+.ensModal .tagContainer {
+    color: #676767;
+    padding: 7px 0 7px 7px;
+    font-size: 15px;
+}
+
+.contactInfoLink {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.ensToggleRowWrapper {
+    max-height: 400px;
+    overflow: auto;
+}
+.chat360__chatbox{bottom:0;height:0;opacity:0;overflow:hidden;width:0}.chat360__chatbox,.chat360__chatbox.chat360__visible{position:fixed;right:0;transition:opacity .4s ease,transform .4s ease;z-index:3147483000}.chat360__chatbox.chat360__visible{border-radius:40px;bottom:80px;box-shadow:0 0 1rem rgba(0,0,0,.1);display:block;height:85vh;margin:.625rem;opacity:1;transform:scale(1) translateY(0);width:403px}.chat360__btn{background-image:-webkit-gradient(linear,left top,right top,from(#327acc),to(#1f5ea3));background-image:linear-gradient(90deg,#327acc,#1f5ea3);border-radius:50%;display:-webkit-box;display:-ms-flexbox;display:flex;height:60px;width:60px;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;cursor:pointer;display:none}.chat360__btn.chat360__btn-widget-visible{display:flex}.chat360__btn-logo1{height:100%;width:100%}.chat360_rectangular_widget_label_icon{align-items:center;background-color:#fff;border-radius:10px;box-shadow:0 0 20px rgba(0,0,0,.1);display:flex;height:100%;justify-content:space-between;overflow:hidden;padding:5px;text-overflow:ellipsis;white-space:nowrap;z-index:123456789}.chat360__rectangular{border-radius:5px}.chat360__btn-logo{height:50%;width:50%}.chat360__btn-cross{align-items:center;background-color:#fff;border-radius:50%;bottom:100%;-webkit-box-shadow:0 0 20px rgba(0,0,0,.15);box-shadow:0 0 20px rgba(0,0,0,.15);cursor:pointer;display:flex;display:-ms-flexbox;height:22px;justify-content:center;position:absolute;right:100%;-webkit-transform:translate(50%,50%);transform:translate(50%,50%);-webkit-transform-origin:bottom right;transform-origin:bottom right;transition:transform .2s ease-in-out;-webkit-transition:transform .2s ease-in-out;width:22px}.chat360__btn-label{color:#373f4a;display:block;font-family:sans-serif;font-size:13px;margin:0;overflow:hidden;white-space:pre-wrap}.chat360__btn-label-cutout{background-color:#fff;border-radius:2px;bottom:6px;height:12px;position:absolute;right:-4px;-webkit-transform:rotate(45deg);transform:rotate(45deg);width:12px;z-index:-1}.chat360__btn-label-container{background-color:#fff;border-radius:5px;-webkit-box-shadow:0 0 20px rgba(0,0,0,.1);box-shadow:0 0 20px rgba(0,0,0,.1);display:flex;flex-direction:column;line-height:23px;margin:0 12px;opacity:0;padding:4px 10px;position:absolute;right:100%;top:50%;transform:translateY(-50%);width:-webkit-max-content;width:-moz-max-content;width:max-content}.chat360__popup-container-img{display:block;height:100%;object-fit:contain;object-position:center;width:100%}.chat360__btn-container{bottom:20px;display:none;opacity:0;position:fixed;right:20px;z-index:314748300}.chat360__btn-container.chat360__btn-visible{display:block;opacity:1}.chat360__chatbox.notification-visible{bottom:5rem;display:block;height:200px;opacity:1;transition:opacity .5s ease;width:200px}.chat360__btn-label-container:hover .chat360__btn-cross{display:flex}.chat360__popup{align-items:center;animation:chat360__fade-in .5s ease-in-out;bottom:0;display:flex;justify-content:center;left:0;position:fixed;right:0;top:0;z-index:3147483001}.chat360__popup-backdrop{background-color:rgba(0,0,0,.5);height:100%;position:absolute;width:100%}.chat360__popup-container{height:100%;max-height:500px;max-width:800px;position:relative;width:100%}.chat360__popup-pdf-container{max-height:700px;max-width:1000px}.chat360__popup-pdf-container img{border:2px solid gray;display:block;margin:0 auto 16px;max-width:none;min-width:none;padding:0}.chat360__popup-container-content{box-sizing:border-box;max-height:100%;overflow:auto;padding:1rem;position:relative;width:100%}.chat360__popup-action-btn{background-color:rgba(229,231,235,.3);border:1px solid rgba(0,0,0,.25);border-radius:4px;box-sizing:border-box;color:#fff;cursor:pointer;display:block;height:3rem;padding:.5rem;text-decoration:none;width:3rem}.chat360__popup-action-btn:hover{color:#fff}.chat360__popup-media-btn-container{right:16px}.chat360__popup-media-btn-container,.chat360__popup-media-btn-container-control{align-items:center;display:flex;flex-direction:row;justify-content:center;position:fixed;top:16px}.chat360__popup-media-btn-container-control{left:16px}.chat360__popup-action-btn:hover{background-color:rgba(229,231,235,.4)}.chat360__popup-close{background-color:#ef4444;border-radius:50%;cursor:pointer;padding:10px;position:absolute;right:1rem;top:1rem;z-index:100}.chat360__btn-cross:hover{-webkit-transform:scale(1.2) translate(50%,50%);transform:scale(1.2) translate(50%,50%)}.chat360__popup-container-pd{align-items:center;background-color:#fff;border-radius:20px;box-sizing:border-box;display:flex;height:100%;justify-content:center;padding:1rem;position:relative}.chat360__btn-container.chat360__bot_placement_left{left:20px;right:auto}.chat360__btn-container:hover .chat360__label-display{display:block}.chat360__btn-container.chat360__bot_placement_left .chat360__btn-label-container{left:100%;right:auto}.chat360__btn-container.chat360__bot_placement_left .chat360__btn-label-cutout{left:-4px;right:auto}.chat360__btn-container.chat360__bot_placement_left .chat360__btn-cross{left:calc(100% - 1.5rem);right:auto}.chat360__btn-open-container.chat360__bot_placement_left{left:20px;right:auto}.chat360__btn-open-container:hover .chat360__label-display{display:block}.chat360__label-display{display:none}.chat360__btn-open-container.chat360__bot_placement_left .chat360__btn-label-container{left:100%;right:auto}.chat360__btn-open-container.chat360__bot_placement_left .chat360__btn-label-cutout{left:-4px;right:auto}.chat360__btn-open-container.chat360__bot_placement_left .chat360__btn-cross{left:calc(100% - 1.5rem);right:auto}@keyframes chat360__fade-in{0%{opacity:0}to{opacity:1}}.chat360__btn_image{display:-webkit-box;display:-ms-flexbox;display:flex;width:70px;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;cursor:pointer}.chat360__btn_image img{object-fit:contain;object-position:center;width:100%}.chat360__btn__unread_count{align-items:center;background-color:#ef4444;border-radius:50%;color:#fff;display:flex;font-size:.8rem;height:20px;justify-content:center;position:absolute;right:0;top:0;width:20px}.chat360__notification-box{background-color:#fff;border-radius:5px;bottom:70px;box-shadow:0 0 20px rgba(0,0,0,.1);height:16rem;margin-right:12px;padding:4px 10px;position:absolute;right:-4px;right:100%;width:9rem!important;width:-webkit-max-content;width:-moz-max-content;width:max-content;z-index:-1}.chat360__conversation-starter-mode{background-color:transparent;bottom:5rem;box-shadow:none;display:block;margin:.625rem;max-width:90vw;opacity:1;width:300px}.chat360__btn-container.label-visible .chat360__btn-label-container{opacity:1;transition:opacity .3s ease}.chat360__btn-container.label-hidden .chat360__btn-label-container{opacity:0!important;transition:opacity .3s ease}.chat360__btn-label-hidden{display:none}.chat360__transition{transition:opacity .4s ease,transform .4s ease}.chat360__minimize.chat360__visible{height:70vh}.chat360__bot_placement_left{left:0;margin:.625rem;right:auto}@media only screen and (min-width:576px){.chat360__chatbox{max-height:685px}.chat360__conversation-starter-mode{max-height:100vh}.chat360__btn-cross{display:none}}@media only screen and (max-width:576px){.chat360__chatbox{max-height:80vh;max-width:85vw;min-width:80vw;opacity:0;transform:scale(.85) translateY(50px);transition:opacity .4s ease,transform .4s ease}.chat360__chatbox.chat360__visible{opacity:1;transform:scale(1) translateY(0)}.chat360__conversation-starter-mode{max-height:70vh;max-width:60vw}}
